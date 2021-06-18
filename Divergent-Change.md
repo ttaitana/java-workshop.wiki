@@ -1,2 +1,1 @@
-# Divergent Change
-
+เมื่อเราต้องการแก้ไข class หนึ่ง จำต้องไปแก้ไข methods อื่น ๆ ที่ไม่เกี่ยวข้องกัน ซึ่งเกิดขึ้นจากการวาง structure ที่ไม่ดี หรือ การ copypasta programming
